@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahorros de Chiquito y Chiquita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>💰 Ahorros de Chiquito y Chiquita 💸</h1>
+
+  <select id="persona">
+    <option value="Chiquito">Chiquito</option>
+    <option value="Chiquita">Chiquita</option>
+  </select>
+
+  <input type="number" id="monto" placeholder="Monto S/" />
+
+  <button id="btn-aporte">💵 Registrar Ahorro</button>
+  <button id="btn-gasto" class="gasto-btn">💸 Registrar Gasto</button>
+
+  <h3 id="total">Total Ahorro: S/ 0</h3>
+  <p id="resumen">Chiquito: S/ 0 | Chiquita: S/ 0</p>
+
+  <ul id="lista-transacciones"></ul>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
